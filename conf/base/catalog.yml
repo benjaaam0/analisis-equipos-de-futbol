@@ -1,4 +1,34 @@
-# Here you can define all your datasets by using simple YAML syntax.
-#
-# Documentation for this file format can be found in "The Data Catalog"
-# Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
+Country:
+  type: pandas.SQLTableDataset
+  table_name: Country
+  credentials: db_creds
+
+League:
+  type: pandas.SQLTableDataset
+  table_name: League
+  credentials: db_creds
+
+Match:
+  type: pandas.SQLTableDataset
+  table_name: Match
+  credentials: db_creds
+
+Player:
+  type: pandas.SQLTableDataset
+  table_name: Player
+  credentials: db_creds
+
+Player_Attributes:
+  type: pandas.SQLTableDataset
+  table_name: Player_Attributes
+  credentials: db_creds
+
+Team:
+  type: pandas.SQLTableDataset
+  table_name: Team
+  credentials: db_creds
+
+Team_Attributes:
+  type: pandas.SQLTableDataset
+  table_name: Team_Attributes
+  credentials: db_creds
